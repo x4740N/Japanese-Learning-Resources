@@ -33,6 +33,7 @@ Genki and quartet are not free as you have to purchase them
 
 ### Online Japanese Dictionaries
 [JPDB](https://jpdb.io/)
+[JLPT Read](https://jlptread.com/jlpt-reading) — Ad-free Japanese graded reading (JLPT N5–N1) with toggleable furigana, synced audio, 25 illustrated vocabulary topics, and free no-login kanji stroke-order & printable PDF worksheet tools.
 
 
 ### Japanese Scentence Structure
